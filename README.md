@@ -10,10 +10,9 @@
 
   ## About Me
 
-  I'm [Ümit Özdemir](https://linkedin.com/in/umittozdemir), a QA Engineer from Turkiye focused on building reliable, scalable, and intelligent quality processes.
+  I'm [Ümit Özdemir](https://linkedin.com/in/umttozdmr), a QA Manager from Turkiye focused on building reliable, scalable, and intelligent quality processes.
 
-  My background includes UI, API, mobile, and performance testing, with hands-on experience in automation using Python, JavaScript, Ruby, and Java. I also hold the Certified
-  Kubernetes Administrator (CKA) certification.
+  My background includes UI, API, mobile, and performance testing, with hands-on experience in automation using Python, JavaScript, Ruby, and Java.
 
   More recently, I’ve been expanding my work into AI-powered QA: using LLMs, intelligent workflows, and agentic tooling to improve test design, accelerate analysis, and
   strengthen software quality at scale.
@@ -57,9 +56,6 @@
   ## Certifications
 
   <p align="left">
-    <a href="https://www.credly.com/badges/45bb5d98-77b6-42b1-84a7-5bfb5b8e144d/public_url">
-      <img src="https://img.shields.io/badge/CKA-Certified%20Kubernetes%20Administrator-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="CKA" />
-    </a>
     <a href="https://app.diplomasafe.com/en-US/diploma/d5e2d09de7b5976ee73ecec6a7e58e62e43066420/istqb-foundation-level-ctfl">
       <img src="https://img.shields.io/badge/ISTQB-CTFL-1F2937?style=for-the-badge&logoColor=white" alt="ISTQB CTFL" />
     </a>
@@ -76,8 +72,8 @@
   ## Connect With Me
 
   <p align="left">
-    <a href="https://linkedin.com/in/umittozdemir">
-      <img src="https://img.shields.io/badge/LinkedIn-umittozdemir-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <a href="https://linkedin.com/in/umttozdmr">
+      <img src="https://img.shields.io/badge/LinkedIn-umttozdmr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://twitter.com/1umitozdemir">
       <img src="https://img.shields.io/badge/X%20%2F%20Twitter-1umitozdemir-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
